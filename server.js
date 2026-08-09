@@ -543,7 +543,13 @@ function operationalAnalytics() {
 }
 
 function safeStaticPath(urlPath) {
-  const cleanPath = urlPath === "/" ? "/index.html" : decodeURIComponent(urlPath);
+  let cleanPath;
+  try {
+    cleanPath = urlPath === "/" ? "/index.html" : decodeURIComponent(urlPath);
+  } catch (e) {
+    // Malformed percent-encoding in URL
+    return null;
+  }
   const filePath = path.normalize(path.join(ROOT, cleanPath));
   const relativePath = path.relative(ROOT, filePath);
   if (relativePath.startsWith("..") || path.isAbsolute(relativePath)) return null;
@@ -923,7 +929,19 @@ function serveStatic(req, res, url) {
     res.end();
     return;
   }
-  fs.createReadStream(filePath).pipe(res);
+  const stream = fs.createReadStream(filePath);
+  stream.on("error", (err) => {
+    // Log and return a 500 so the request does not hang or crash the server
+    console.error("Error streaming static file:", err);
+    if (!res.headersSent) {
+      res.writeHead(500, {
+        "Content-Type": "text/plain; charset=utf-8",
+        ...securityHeaders()
+      });
+    }
+    res.end("Server error");
+  });
+  stream.pipe(res);
 }
 
 assertProductionConfig();
