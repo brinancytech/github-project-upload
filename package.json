@@ -1,0 +1,17 @@
+{
+  "name": "clarity-water-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clarity Water Technologies Limited website with a lightweight backend API.",
+  "main": "server.js",
+  "scripts": {
+    "check": "node --check server.js && node --check script.js && node --check page-content.js && node --check contact.js && node --check admin.js",
+    "test": "node --test test/*.test.js",
+    "start": "node server.js",
+    "tunnel": "tools\\ngrok\\ngrok.exe http 3000 --config tools\\ngrok\\ngrok.yml",
+    "tunnel:check": "tools\\ngrok\\ngrok.exe config check --config tools\\ngrok\\ngrok.yml"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
