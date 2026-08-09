@@ -1,0 +1,40 @@
+[
+  {
+    "id": "5c495e81-78a9-4b2e-a918-5fdc0685a017",
+    "number": "QTN-2026-0001",
+    "type": "quotation",
+    "status": "draft",
+    "createdAt": "2026-06-25T09:52:21.004Z",
+    "customerName": "Rayan Kinuthia",
+    "customerPhone": "0757837370",
+    "customerEmail": "brianmash12@gmail.com",
+    "notes": "",
+    "taxRate": 2,
+    "items": [
+      {
+        "stockId": "stk-solar-001",
+        "description": "Solar Panel 450W",
+        "quantity": 1,
+        "unitPrice": 18500,
+        "lineTotal": 18500
+      },
+      {
+        "stockId": "stk-tank-001",
+        "description": "Water Storage Tank 5000L",
+        "quantity": 1,
+        "unitPrice": 62000,
+        "lineTotal": 62000
+      },
+      {
+        "stockId": "stk-filter-001",
+        "description": "Domestic Water Filter Kit",
+        "quantity": 1,
+        "unitPrice": 12500,
+        "lineTotal": 12500
+      }
+    ],
+    "subtotal": 93000,
+    "tax": 1860,
+    "total": 94860
+  }
+]

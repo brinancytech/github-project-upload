@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clarity Water Admin</title>
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="loading.css">
+</head>
+<body>
+  <div class="page-loader" role="status" aria-live="polite"><img src="assets/clarity-letterhead.jpeg" alt="Clarity Water Technologies Limited"><span>Loading</span></div>
+  <main class="admin-shell">
+    <section class="login-panel" id="login-panel">
+      <h1>Admin Access</h1>
+      <p>Sign in to manage stock, quotations, invoices and customer requests.</p>
+      <form id="login-form">
+        <label>
+          Username
+          <input id="admin-username" name="username" type="text" autocomplete="username" required>
+        </label>
+        <label>
+          Password
+          <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+        </label>
+        <button type="submit">Sign In</button>
+      </form>
+      <p class="message" id="login-message" role="status"></p>
+      <p class="hint">Use the admin credentials configured for this deployment.</p>
+    </section>
+
+    <section class="dashboard is-hidden" id="dashboard">
+      <aside class="admin-sidebar" aria-label="Admin sections">
+        <div class="sidebar-title">
+          <strong>Clarity Admin</strong>
+          <span>Operations</span>
+        </div>
+        <nav class="admin-menu">
+          <p>Main</p>
+          <a class="is-active" href="#overview"><span></span>Overview</a>
+          <a href="#reports"><span></span>Reports</a>
+          <a href="#customer-requests"><span></span>Requests</a>
+          <p>Manage</p>
+          <a href="#stock-management"><span></span>Stock</a>
+          <a href="#documents"><span></span>Documents</a>
+          <a href="#website-content"><span></span>Content</a>
+        </nav>
+        <div class="sidebar-footer">
+          <p>Account</p>
+          <a href="index.html">View Website</a>
+          <button id="logout-button" type="button">Log Out</button>
+        </div>
+      </aside>
+
+      <div class="admin-workspace">
+        <div class="dashboard-top" id="overview">
+          <div>
+            <p class="eyebrow">Admin Dashboard</p>
+            <h1>Operations control centre</h1>
+          </div>
+          <div class="top-actions">
+            <div class="request-inbox">
+              <button id="request-inbox-button" class="request-inbox-button" type="button" aria-expanded="false" aria-controls="request-inbox-panel" aria-label="Open customer request inbox">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2h9A3.5 3.5 0 0 1 20 5.5v7A3.5 3.5 0 0 1 16.5 16H11l-4.6 4.1A.85.85 0 0 1 5 19.45V16.1A3.5 3.5 0 0 1 4 12.5v-7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8h8M8 11.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <span class="request-inbox-count is-hidden" id="request-inbox-count" aria-hidden="true">0</span>
+              </button>
+              <section class="request-inbox-panel is-hidden" id="request-inbox-panel" aria-label="Customer request inbox">
+                <div class="request-inbox-heading"><strong>Customer requests</strong><span id="request-inbox-total">0 requests</span></div>
+                <div class="request-inbox-list" id="request-inbox-list"></div>
+                <a class="request-inbox-link" id="request-inbox-view-all" href="#customer-requests">View all requests</a>
+              </section>
+            </div>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="summary-grid" id="summary-grid"></div>
+
+        <section class="panel reports-panel" id="reports">
+          <div class="panel-heading">
+            <div><p class="section-kicker">Analytics</p><h2>Operations reports</h2></div>
+            <p>Live visual summaries of inventory, activity and published website content.</p>
+          </div>
+          <div class="report-dashboard">
+            <article class="report-chart-card"><div class="chart-heading"><h3>Inventory health</h3><span id="inventory-chart-total"></span></div><div class="donut-chart" id="inventory-chart" aria-label="Inventory health chart"><span id="inventory-chart-label"></span></div><div class="chart-key"><span><i class="chart-good"></i>Healthy stock</span><span><i class="chart-alert"></i>Needs reorder</span></div></article>
+            <article class="report-chart-card"><div class="chart-heading"><h3>Website content</h3><span id="content-chart-total"></span></div><div class="bar-chart" id="content-chart" aria-label="Published content by type"></div></article>
+            <article class="report-chart-card report-actions"><div><h3>Export reports</h3><p>Download a spreadsheet-ready CSV for your records or print a complete operations summary.</p></div><button type="button" data-report="inventory">Inventory report</button><button type="button" data-report="activity">Activity report</button><button type="button" data-report="content">Content report</button><button type="button" class="report-print" id="print-report">Print summary</button></article>
+          </div>
+        </section>
+
+        <section class="panel" id="customer-requests">
+            <div class="panel-heading">
+              <div>
+                <p class="section-kicker">Inbox</p>
+                <h2>Customer requests</h2>
+              </div>
+              <p>New quote and consultation messages submitted through the website.</p>
+            </div>
+            <div id="request-list" class="record-list"></div>
+        </section>
+
+        <section class="panel" id="stock-management">
+          <div class="panel-heading">
+            <div>
+              <p class="section-kicker">Inventory</p>
+              <h2>Stock Management</h2>
+            </div>
+            <p>Update quantities, reorder levels and prices. Invoice generation deducts stock automatically.</p>
+          </div>
+          <form class="stock-form" id="stock-form">
+            <input name="name" type="text" placeholder="Item name" required>
+            <input name="category" type="text" placeholder="Category">
+            <input name="sku" type="text" placeholder="SKU">
+            <input name="quantity" type="number" min="0" placeholder="Qty" required>
+            <input name="reorderLevel" type="number" min="0" placeholder="Reorder">
+            <input name="unitPrice" type="number" min="0" step="0.01" placeholder="Unit price" required>
+            <button type="submit">Add Stock</button>
+          </form>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Category</th>
+                  <th>SKU</th>
+                  <th>Qty</th>
+                  <th>Reorder</th>
+                  <th>Unit Price</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="stock-table"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel" id="documents">
+          <div class="panel-heading">
+            <div>
+              <p class="section-kicker">Billing</p>
+              <h2>Generate Quotation or Invoice</h2>
+            </div>
+            <p>Build documents from stock items or custom service lines, then print or save as PDF from the browser.</p>
+          </div>
+          <form class="document-form" id="document-form">
+            <select name="type" required>
+              <option value="quotation">Quotation</option>
+              <option value="invoice">Invoice</option>
+            </select>
+            <input name="customerName" type="text" placeholder="Customer name" required>
+            <input name="customerPhone" type="tel" placeholder="Phone">
+            <input name="customerEmail" type="email" placeholder="Email">
+            <input name="taxRate" type="number" min="0" step="0.01" value="0" placeholder="Tax %">
+            <textarea name="notes" rows="2" placeholder="Notes"></textarea>
+            <div class="line-items">
+              <div class="line-heading">
+                <h3>Line Items</h3>
+                <button id="add-line-button" type="button">Add Item</button>
+              </div>
+              <div id="line-items"></div>
+            </div>
+            <button type="submit">Generate Document</button>
+            <p class="message" id="document-message"></p>
+          </form>
+          <div class="document-history-inline"><div class="line-heading"><h3>Recent documents</h3><span>Print quotations and invoices when needed.</span></div><div id="document-list" class="record-list"></div></div>
+        </section>
+
+        <section class="panel" id="website-content">
+          <div class="panel-heading">
+            <div>
+              <p class="section-kicker">Publishing</p>
+              <h2>Website Content</h2>
+            </div>
+            <p>Add products, project cards, shop items and career opportunity posters that appear on the public website.</p>
+          </div>
+          <div class="content-admin-grid">
+            <details class="content-dropdown" open>
+              <summary>Add Product</summary>
+              <form class="content-form" data-content-form="products">
+                <input name="title" type="text" placeholder="Product name" required>
+                <input name="category" type="text" placeholder="Category" required>
+                <textarea name="description" rows="3" placeholder="Description" required></textarea>
+                <label class="file-field">Upload item photo<input name="image" type="file" accept="image/*"></label>
+                <button type="submit">Add Product</button>
+              </form>
+            </details>
+            <details class="content-dropdown">
+              <summary>Add Project</summary>
+              <form class="content-form" data-content-form="projects">
+                <input name="title" type="text" placeholder="Project title" required>
+                <textarea name="description" rows="3" placeholder="Description" required></textarea>
+                <label class="file-field">Upload image<input name="image" type="file" accept="image/*"></label>
+                <button type="submit">Add Project</button>
+              </form>
+            </details>
+            <details class="content-dropdown">
+              <summary>Add Shop Item</summary>
+              <form class="content-form" data-content-form="shopItems">
+                <input name="title" type="text" placeholder="Item name" required>
+                <input name="category" type="text" placeholder="Category e.g. Pumps">
+                <input name="price" type="number" min="0" step="0.01" placeholder="Price in KES">
+                <textarea name="description" rows="3" placeholder="Description" required></textarea>
+                <label class="file-field">Upload image<input name="image" type="file" accept="image/*"></label>
+                <button type="submit">Add Shop Item</button>
+              </form>
+            </details>
+            <details class="content-dropdown">
+              <summary>Add Career Poster</summary>
+              <form class="content-form" data-content-form="careers">
+                <input name="title" type="text" placeholder="Job title or poster heading" required>
+                <textarea name="description" rows="3" placeholder="Opportunity details" required></textarea>
+                <label class="file-field">Upload poster<input name="image" type="file" accept="image/*"></label>
+                <button type="submit">Add Poster</button>
+              </form>
+            </details>
+          </div>
+          <p class="message" id="content-message"></p>
+          <div class="content-lists">
+            <details class="content-dropdown" open>
+              <summary>Products</summary>
+              <div id="admin-products-list" class="record-list"></div>
+            </details>
+            <details class="content-dropdown">
+              <summary>Projects</summary>
+              <div id="admin-projects-list" class="record-list"></div>
+            </details>
+            <details class="content-dropdown">
+              <summary>Shop Items</summary>
+              <div id="admin-shop-list" class="record-list"></div>
+            </details>
+            <details class="content-dropdown">
+              <summary>Career Posters</summary>
+              <div id="admin-careers-list" class="record-list"></div>
+            </details>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+  <script src="loading.js"></script>
+</body>
+</html>

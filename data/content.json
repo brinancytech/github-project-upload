@@ -1,0 +1,203 @@
+{
+  "products": [
+    {
+      "id": "products-borehole-drilling",
+      "title": "Borehole Drilling",
+      "category": "Water",
+      "description": "Site assessment, drilling support, casing, pump selection and water access planning.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/water-pumps_kenya.webp"
+    },
+    {
+      "id": "products-water-pumps",
+      "title": "Water Pumps",
+      "category": "Water",
+      "description": "Surface, booster, submersible and solar pump solutions for homes, farms and commercial sites.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/water-pumps_kenya.webp"
+    },
+    {
+      "id": "products-solar-panels-backups",
+      "title": "Solar Panels & Backups",
+      "category": "Energy",
+      "description": "Solar panels, inverters, batteries and backup systems for dependable power.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/solar-solutions_1122667480.webp"
+    },
+    {
+      "id": "products-water-treatment",
+      "title": "Water Treatment",
+      "category": "Treatment",
+      "description": "Filtration, softening, reverse osmosis and treatment units for safer water.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/water-treatment_1927183718.jpg"
+    },
+    {
+      "id": "products-water-tower-structures",
+      "title": "Water Tower Structures",
+      "category": "Storage",
+      "description": "Elevated storage and tower structures designed around site needs and capacity.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/irrigation-and-water-supply-accessories_1055965234.jpg"
+    },
+    {
+      "id": "products-irrigation-accessories",
+      "title": "Irrigation Accessories",
+      "category": "Water",
+      "description": "Pressure tanks, water meters, fittings and practical accessories for water distribution.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/irrigation-and-water-supply-accessories_1055965234.jpg"
+    },
+    {
+      "id": "products-generators-backup",
+      "title": "Generators & Backup",
+      "category": "Energy",
+      "description": "Generator and backup equipment options for sites that need extra resilience.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/generators_1054224168.jpg"
+    },
+    {
+      "id": "products-chemicals-media",
+      "title": "Chemicals & Media",
+      "category": "Treatment",
+      "description": "Water treatment chemicals, media and support items for maintenance plans.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/chemicals_1761400036.jpg"
+    }
+  ],
+  "services": [
+    {
+      "title": "Borehole Drilling",
+      "summary": "Plan, drill and equip boreholes for domestic, agricultural and commercial water supply.",
+      "points": [
+        "Site review and drilling guidance",
+        "Pump sizing and installation support",
+        "Post-drilling water handling recommendations"
+      ]
+    },
+    {
+      "title": "Solar Backup",
+      "summary": "Reduce downtime with solar panels, batteries and inverter backup systems.",
+      "points": [
+        "Load assessment",
+        "Panel and battery matching",
+        "Backup planning for pumps and buildings"
+      ]
+    },
+    {
+      "title": "Water Treatment",
+      "summary": "Improve water quality with practical filtration and treatment systems.",
+      "points": [
+        "Water quality review",
+        "Filtration and purification equipment",
+        "Maintenance and media guidance"
+      ]
+    },
+    {
+      "title": "Tower Structures",
+      "summary": "Support reliable storage and pressure using elevated water tower structures.",
+      "points": [
+        "Capacity planning",
+        "Structure recommendations",
+        "Pump and tank integration"
+      ]
+    }
+  ],
+  "newsItems": [
+    {
+      "title": "Borehole planning for reliable water access",
+      "date": "Service Update",
+      "image": "images/solarpumping.jpeg"
+    },
+    {
+      "title": "Solar backup systems for homes and businesses",
+      "date": "Energy Solutions",
+      "image": "images/d2.jpeg"
+    },
+    {
+      "title": "Water treatment support for safer supply",
+      "date": "Treatment Services",
+      "image": "images/t6.jpeg"
+    },
+    {
+      "title": "Pumps and tanks sized around your site",
+      "date": "Water Systems",
+      "image": "images/t4.jpg"
+    }
+  ],
+  "aboutItems": [
+    {
+      "title": "Technical Team",
+      "text": "Focused on practical water and energy systems.",
+      "image": "images/s1.jpeg"
+    },
+    {
+      "title": "Company History",
+      "text": "Built around water access, treatment and power reliability.",
+      "image": "images/t1.jpeg"
+    },
+    {
+      "title": "Consultations",
+      "text": "Project conversations for homes, institutions and farms.",
+      "image": "images/s3.jpeg"
+    },
+    {
+      "title": "Service Area",
+      "text": "Located along Postal Lane, Kibiro House.",
+      "image": "images/t7.jpeg"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-borehole-supply",
+      "title": "Borehole Supply",
+      "category": "Water Access",
+      "description": "Planning and equipment support for reliable groundwater access.",
+      "image": "images/solarpumping.jpeg",
+      "details": "A complete water-access approach, from site planning and drilling support to pump selection and dependable distribution."
+    },
+    {
+      "id": "project-solar-pumping",
+      "title": "Solar Pumping",
+      "category": "Solar Energy",
+      "description": "Power-efficient pumping systems for remote or high-demand sites.",
+      "image": "images/d2.jpeg",
+      "details": "Solar-powered pumping and control equipment designed to reduce running costs while keeping water moving when it matters."
+    },
+    {
+      "id": "project-water-storage",
+      "title": "Water Storage",
+      "category": "Storage Systems",
+      "description": "Tank and tower structures integrated with pumps and pressure needs.",
+      "image": "images/t4.jpg",
+      "details": "Elevated tanks, tower structures and pumping systems planned together for reliable storage, pressure and supply."
+    }
+  ],
+  "shopItems": [
+    {
+      "id": "shop-pumps",
+      "title": "Submersible Borehole Pump",
+      "category": "Pumps",
+      "price": 45000,
+      "description": "Reliable borehole pump for domestic, farm and light commercial water supply.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/water-pumps_kenya.webp"
+    },
+    {
+      "id": "shop-solar-equipment",
+      "title": "Solar Backup Kit",
+      "category": "Solar",
+      "price": 85000,
+      "description": "Panel, inverter and battery backup package for keeping water systems running.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/solar-solutions_1122667480.webp"
+    },
+    {
+      "id": "shop-tanks-treatment",
+      "title": "Water Treatment Filter",
+      "category": "Treatment",
+      "price": 18500,
+      "description": "Compact filtration unit for improving water clarity and everyday usability.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/water-treatment_1927183718.jpg"
+    },
+    {
+      "id": "shop-pressure-tank",
+      "title": "Pressure Tank",
+      "category": "Storage",
+      "price": 12000,
+      "description": "Pressure control tank for pump protection and steady water flow.",
+      "image": "https://www.davisandshirtliff.com/images/com_hikashop/upload/thumbnails/215x300/irrigation-and-water-supply-accessories_1055965234.jpg"
+    }
+  ],
+  "careers": []
+}

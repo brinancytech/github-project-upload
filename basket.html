@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basket | Clarity Water Technologies</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="loading.css">
+</head>
+<body>
+  <div class="page-loader" role="status" aria-live="polite"><img src="assets/clarity-letterhead.jpeg" alt="Clarity Water Technologies Limited"><span>Loading</span></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><img src="assets/clarity-letterhead.jpeg" alt="Clarity Water Technologies Limited"></a><nav class="site-nav is-open"><a href="products.html">Solutions</a><div class="nav-dropdown"><button type="button">Explore</button><div class="nav-dropdown-menu"><a href="shop.html">Shop</a><a href="projects.html">Projects</a><a href="improving-lives.html">#ImprovingLives</a><a href="careers.html">Careers</a></div></div><a href="contact.html">Contact</a><a href="admin.html">Admin</a><a class="basket-nav" href="basket.html" aria-label="Basket"><span class="cart-icon" aria-hidden="true"></span><span class="basket-count" aria-hidden="true">0</span></a></nav></div></header>
+  <main>
+    <section class="page-hero"><h1>Basket</h1><p>Review selected equipment, adjust quantities, then request a quote from the Clarity Water team.</p></section>
+    <section class="content-band basket-page">
+      <div class="basket-review">
+        <div class="shop-toolbar">
+          <h2>Selected items</h2>
+          <p>Quantities can be adjusted before checkout.</p>
+        </div>
+        <div id="basket-items" class="basket-items"></div>
+      </div>
+      <aside class="basket-panel" aria-label="Basket checkout options">
+        <h2>Checkout</h2>
+        <div class="basket-total"><span>Total</span><strong id="basket-total">KES 0</strong></div>
+        <div class="checkout-options">
+          <a id="basket-checkout" href="contact.html">Request Quote</a>
+          <a id="basket-whatsapp-checkout" class="whatsapp-checkout" href="https://wa.me/254733289272" target="_blank" rel="noopener">Checkout on WhatsApp</a>
+          <a class="secondary-checkout" href="shop.html">Continue Shopping</a>
+          <button id="basket-clear" type="button">Clear Basket</button>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <script src="page-content.js"></script>
+  <script src="loading.js"></script>
+</body>
+</html>
