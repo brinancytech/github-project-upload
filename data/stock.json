@@ -1,0 +1,682 @@
+[
+  {
+    "id": "aug-submersible-pumps-01",
+    "name": "SCM8(A)",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-01",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 45000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-02",
+    "name": "3DQGD24",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-02",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 15000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-03",
+    "name": "4DSM3/18 (DOYIN)",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-03",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 32000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-04",
+    "name": "DSD 3/18 (Davis)",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-04",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 35000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-05",
+    "name": "4SDM3/10",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-05",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 0,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-06",
+    "name": "4SDM3/13",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-06",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 26000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-07",
+    "name": "4SDM3/7",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-07",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 22000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-08",
+    "name": "3SDM227",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-08",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 24000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-09",
+    "name": "CR10-16",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-09",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 0,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-10",
+    "name": "3BPN1-26",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-10",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 24000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-11",
+    "name": "SDW400",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-11",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 8500,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-12",
+    "name": "BPS 3-18",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-12",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 35000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-13",
+    "name": "4SP8-28",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-13",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 54000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-14",
+    "name": "4SA6/50",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-14",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 44000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-15",
+    "name": "4SA6/42",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-15",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 40000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-16",
+    "name": "4SN8/44",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-16",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 58000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-17",
+    "name": "SP7-23",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-17",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 78000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-18",
+    "name": "DP6M-17 (9.2 kW)",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-18",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 120000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-19",
+    "name": "QDX32",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-19",
+    "quantity": 3,
+    "reorderLevel": 0,
+    "unitPrice": 16000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-20",
+    "name": "QDX17",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-20",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 14000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-submersible-pumps-21",
+    "name": "PPB50 (Swimming Pool)",
+    "category": "Submersible Pumps",
+    "sku": "AUG-SUBMERSIBLE-PUMPS-21",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 45000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-surface-pumps-01",
+    "name": "MJET 100",
+    "category": "Surface Pumps",
+    "sku": "AUG-SURFACE-PUMPS-01",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 15000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-surface-pumps-02",
+    "name": "CPM190/1",
+    "category": "Surface Pumps",
+    "sku": "AUG-SURFACE-PUMPS-02",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 27800,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-surface-pumps-03",
+    "name": "CPM158/1",
+    "category": "Surface Pumps",
+    "sku": "AUG-SURFACE-PUMPS-03",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 14000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-surface-pumps-04",
+    "name": "CAM60",
+    "category": "Surface Pumps",
+    "sku": "AUG-SURFACE-PUMPS-04",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 27000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-surface-pumps-05",
+    "name": "APF",
+    "category": "Surface Pumps",
+    "sku": "AUG-SURFACE-PUMPS-05",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 40000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-surface-pumps-06",
+    "name": "QB60",
+    "category": "Surface Pumps",
+    "sku": "AUG-SURFACE-PUMPS-06",
+    "quantity": 3,
+    "reorderLevel": 0,
+    "unitPrice": 6500,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-motors-01",
+    "name": "4SD3/50 (4 kW Doyin)",
+    "category": "Motors",
+    "sku": "AUG-MOTORS-01",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 34000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-motors-02",
+    "name": "4YSM2200",
+    "category": "Motors",
+    "sku": "AUG-MOTORS-02",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 26000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-motors-03",
+    "name": "4YS4000 (2) Topflow",
+    "category": "Motors",
+    "sku": "AUG-MOTORS-03",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 34000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-motors-04",
+    "name": "4PD-3",
+    "category": "Motors",
+    "sku": "AUG-MOTORS-04",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 0,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-motors-05",
+    "name": "4PD-4",
+    "category": "Motors",
+    "sku": "AUG-MOTORS-05",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 34000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-motors-06",
+    "name": "H61500T218",
+    "category": "Motors",
+    "sku": "AUG-MOTORS-06",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 110000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-pump-controllers-01",
+    "name": "E-GUARD (T20)",
+    "category": "Pump Controllers",
+    "sku": "AUG-PUMP-CONTROLLERS-01",
+    "quantity": 3,
+    "reorderLevel": 0,
+    "unitPrice": 18000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-pump-controllers-02",
+    "name": "DYM-SO3 (1)",
+    "category": "Pump Controllers",
+    "sku": "AUG-PUMP-CONTROLLERS-02",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 0,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-pump-controllers-03",
+    "name": "Control Box",
+    "category": "Pump Controllers",
+    "sku": "AUG-PUMP-CONTROLLERS-03",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 0,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-pump-controllers-04",
+    "name": "2M3",
+    "category": "Pump Controllers",
+    "sku": "AUG-PUMP-CONTROLLERS-04",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 34000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-pump-controllers-05",
+    "name": "PC-59",
+    "category": "Pump Controllers",
+    "sku": "AUG-PUMP-CONTROLLERS-05",
+    "quantity": 6,
+    "reorderLevel": 0,
+    "unitPrice": 6500,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-pump-controllers-06",
+    "name": "Solar Heater Control",
+    "category": "Pump Controllers",
+    "sku": "AUG-PUMP-CONTROLLERS-06",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 8000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-splicing-kits-01",
+    "name": "Cable Joint (2) Borehole",
+    "category": "Splicing Kits",
+    "sku": "AUG-SPLICING-KITS-01",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 1600,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-splicing-kits-02",
+    "name": "Cable Joint",
+    "category": "Splicing Kits",
+    "sku": "AUG-SPLICING-KITS-02",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 1200,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-electrical-01",
+    "name": "Overload",
+    "category": "Electrical",
+    "sku": "AUG-ELECTRICAL-01",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 3500,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-voltage-protectors-01",
+    "name": "AVS 3P",
+    "category": "Voltage Protectors",
+    "sku": "AUG-VOLTAGE-PROTECTORS-01",
+    "quantity": 0,
+    "reorderLevel": 0,
+    "unitPrice": 12000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-voltage-protectors-02",
+    "name": "Digital AVS",
+    "category": "Voltage Protectors",
+    "sku": "AUG-VOLTAGE-PROTECTORS-02",
+    "quantity": 0,
+    "reorderLevel": 0,
+    "unitPrice": 6500,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-accessories-01",
+    "name": "Float Switch (102W)",
+    "category": "Accessories",
+    "sku": "AUG-ACCESSORIES-01",
+    "quantity": 3,
+    "reorderLevel": 0,
+    "unitPrice": 750,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-accessories-02",
+    "name": "Cooling Sleeve",
+    "category": "Accessories",
+    "sku": "AUG-ACCESSORIES-02",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 0,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-accessories-03",
+    "name": "Adapter Set 2.5 mm",
+    "category": "Accessories",
+    "sku": "AUG-ACCESSORIES-03",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 4500,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-treatment-01",
+    "name": "7 Stage Filtration System",
+    "category": "Treatment",
+    "sku": "AUG-TREATMENT-01",
+    "quantity": 0,
+    "reorderLevel": 0,
+    "unitPrice": 35000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-filter-housing-01",
+    "name": "Double Housing Clear",
+    "category": "Filter Housing",
+    "sku": "AUG-FILTER-HOUSING-01",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 4800,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-filter-housing-02",
+    "name": "Blue Filter Housing",
+    "category": "Filter Housing",
+    "sku": "AUG-FILTER-HOUSING-02",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 2000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-filter-housing-03",
+    "name": "Clear Housing + Resin Cart",
+    "category": "Filter Housing",
+    "sku": "AUG-FILTER-HOUSING-03",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 2700,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-filter-cartridges-01",
+    "name": "PP Sediment 5µm 20in",
+    "category": "Filter Cartridges",
+    "sku": "AUG-FILTER-CARTRIDGES-01",
+    "quantity": 8,
+    "reorderLevel": 0,
+    "unitPrice": 700,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-filter-cartridges-02",
+    "name": "PP Sediment 10µm 20in",
+    "category": "Filter Cartridges",
+    "sku": "AUG-FILTER-CARTRIDGES-02",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 800,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-filter-cartridges-03",
+    "name": "PP Sediment 5µm 10in",
+    "category": "Filter Cartridges",
+    "sku": "AUG-FILTER-CARTRIDGES-03",
+    "quantity": 19,
+    "reorderLevel": 0,
+    "unitPrice": 400,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-filter-cartridges-04",
+    "name": "CTO Filter 5µm 20in",
+    "category": "Filter Cartridges",
+    "sku": "AUG-FILTER-CARTRIDGES-04",
+    "quantity": 6,
+    "reorderLevel": 0,
+    "unitPrice": 500,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-filter-cartridges-05",
+    "name": "CTO Filter 5µm 10in",
+    "category": "Filter Cartridges",
+    "sku": "AUG-FILTER-CARTRIDGES-05",
+    "quantity": 4,
+    "reorderLevel": 0,
+    "unitPrice": 400,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-01",
+    "name": "Glycol 20L",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-01",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 8000,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-02",
+    "name": "Sparko IT 1L",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-02",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 1900,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-03",
+    "name": "pH Plus 5L",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-03",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 770,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-04",
+    "name": "pH Drop 20L",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-04",
+    "quantity": 3,
+    "reorderLevel": 0,
+    "unitPrice": 3500,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-05",
+    "name": "pH Drop 5kg",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-05",
+    "quantity": 5,
+    "reorderLevel": 0,
+    "unitPrice": 3500,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-06",
+    "name": "Chlorine 90% 5kg",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-06",
+    "quantity": 6,
+    "reorderLevel": 0,
+    "unitPrice": 2400,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-07",
+    "name": "Chlorine 65% 20L",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-07",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 2400,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-08",
+    "name": "Stain Control 5kg",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-08",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 0,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-09",
+    "name": "Water Floc 5L",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-09",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 1100,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-10",
+    "name": "Algae Cure 20L",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-10",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 1610,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-11",
+    "name": "Algae Cure 1L",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-11",
+    "quantity": 2,
+    "reorderLevel": 0,
+    "unitPrice": 4400,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "aug-chemicals-12",
+    "name": "Supa Touch 1L",
+    "category": "Chemicals",
+    "sku": "AUG-CHEMICALS-12",
+    "quantity": 1,
+    "reorderLevel": 0,
+    "unitPrice": 1800,
+    "updatedAt": "2026-08-02T00:00:00.000Z"
+  }
+]

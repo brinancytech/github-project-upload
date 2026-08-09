@@ -1,0 +1,20 @@
+[
+  {
+    "id": "25954957-2ae1-4889-9ac1-51dc367cd25c",
+    "createdAt": "2026-06-29T13:11:42.307Z",
+    "status": "new",
+    "name": "Brian Macharia",
+    "phone": "0757837370",
+    "service": "Pumps",
+    "details": "Shop basket request: Submersible Borehole Pump x1 | Estimated total: Ksh 45,000"
+  },
+  {
+    "id": "3b7dca70-d0ff-473a-98a4-ab57c6aff177",
+    "createdAt": "2026-06-25T10:38:26.111Z",
+    "status": "new",
+    "name": "Brian Macharia",
+    "phone": "0757837370",
+    "service": "Water Treatment",
+    "details": "water softeninig"
+  }
+]
